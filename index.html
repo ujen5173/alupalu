@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>💖 Do you love me alupalu? 💖</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=paquito@400,500,700&f[]=satoshi@300,400,700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="container">
+       <div id="dynamic-message" class="dynamic-message"></div>
+      
+      <div class="bunny-container">
+        <img
+          src="/public/bunny-eating-carrot.gif"
+          alt="Hello Dear..."
+          width="200"
+          height="200"
+          class="bunny-image"
+        />
+      </div>
+      
+      <h1 class="title">
+        Hey! Do you love me?<br />
+        <span class="subtitle">Like reallyyyyyy? 💕</span>
+      </h1>
+
+      <div class="button-container">
+        <button id="obiously-yes" data-type="yes" class="btn-primary">
+          <span class="btn-text">Obviously Biaatch!!!</span>
+          <span class="btn-emoji">😍</span>
+        </button>
+        <button id="yes" data-type="yes" class="btn-primary">
+          <span class="btn-text">Yes</span>
+          <span class="btn-emoji">💖</span>
+        </button>
+        <button id="no" data-type="no" class="btn-danger">
+          <span class="btn-text">No</span>
+          <span class="btn-emoji">😢</span>
+        </button>
+        <button id="hell-nah" data-type="no" class="btn-danger">
+          <span class="btn-text">Hell nahh</span>
+          <span class="btn-emoji">😤</span>
+        </button>
+      </div>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
